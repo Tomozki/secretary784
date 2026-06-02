@@ -1,0 +1,11 @@
+name = "secretary784"
+main = "worker.js"
+compatibility_date = "2024-05-29"
+workers_dev = true
+
+[vars]
+# Add any non-secret variables here (e.g., ENVIRONMENT = "production")
+TELEGRAM_TOKEN = "8788355069:AAGSXoxobXqLHdyC0jEgJIpFIt5qQI-KrIk"
+[[kv_namespaces]]
+binding = "MESSAGES_KV"
+id = "619140ec9b6042c69b23a783cf83d153"
